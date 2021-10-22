@@ -1,0 +1,83 @@
+Informe del perfilamiento de las fuentes de datos entregadas
+
+Sobre la fuente de datos Aeropuertos, tiene 292 registros, se presenta el resumen de las columnas númericas:
+
++-------+-----------------+------------------+-------+------------------+----------+--------------------+
+|summary|   longitud_pista|       ancho_pista|   pbmo|         elevacion|resolucion|numero_vuelos_origen|
++-------+-----------------+------------------+-------+------------------+----------+--------------------+
+|  count|              292|               292|    292|               292|       292|                 292|
+|   mean| 962.445205479452|17.633561643835616|    NaN|1073.3082191780823|       NaN|                 NaN|
+| stddev|540.0191104015921|10.356164406912008|    NaN|1580.8586233906904|       NaN|                 NaN|
+|    min|            200.0|              10.0|  400.0|               0.0|     2,279|                 1.0|
+|    25%|            700.0|              10.0| 2000.0|             357.0|       NaN|               182.0|
+|    50%|            800.0|              15.0| 3000.0|             594.0|       NaN|             76692.0|
+|    75%|           1200.0|              20.0|12202.0|             870.0|       NaN|           1028334.0|
+|    max|           3800.0|              75.0|    NaN|            9740.0|       nan|                 NaN|
++-------+-----------------+------------------+-------+------------------+----------+--------------------+
+
+
+Completitud
+iata 209 - 28%
+
+propietario 3 - 0.9%
+
+pbmo 55 - 0.8%
+
+resolucion 6 - 0.9%
+
+fecha_vigencia 221 - 24%
+
+numero_vuelos_origen 71 - 75%
+
+
+PREPROCESAMIENTO
+Reemplazo de valores nulos y selección de subconjunto de columnas según las preguntas de negocio
++---+-----+----+--------------------+--------------------+------------------+-------------+-------+--------+--------------------+--------------+-----------+-------+---------+------------------+-----+----------+--------------------+----------------+-------------+
+|_c0|sigla|iata|              nombre|           municipio|      departamento|    categoria|latitud|longitud|          explotador|longitud_pista|ancho_pista|   pbmo|elevacion|fecha_construccion|clase|      tipo|numero_vuelos_origen|gcd_departamento|gcd_municipio|
++---+-----+----+--------------------+--------------------+------------------+-------------+-------+--------+--------------------+--------------+-----------+-------+---------+------------------+-----+----------+--------------------+----------------+-------------+
+|274|  BOG| BOG|           EL DORADO|        Bogotá, D.C.|      Bogotá, D.C.|Internacional| 4.7017|-74.1469|  EN CONCESION CODAD|        3800.0|       60.0|    0.0|   8356.0|        1999-12-09|   4E| Aerocivil|           1804153.0|              11|        11001|
+|134|  9DG| 000|        EL LAGO - CA|             Piedras|            Tolima|    Aeródromo| 4.5575|-74.9003|OSMANI RODRIGUEZ ...|         350.0|       10.0|  500.0|   1050.0|        2016-12-17|   UL|   Privado|            479797.0|              73|        73547|
+|803|  TLU| TLU|                TOLU|          Tolú Viejo|             Sucre|     Regional| 9.5095|-75.5859|           AEROCIVIL|        1350.0|       16.0|12202.0|     15.0|        2000-12-24|   2A| Aerocivil|            227253.0|              70|        70823|
+|174|  9MK| 000|      VILLA ISABELLA|            Trinidad|          Casanare|    Aeródromo| 5.2993|-71.3434|          TAES LTDA.|         800.0|       10.0| 2000.0|    620.0|        2018-10-31|   1A|Fumigación|            493950.0|              85|        85430|
+|344|  CUC| CUC|         CAMILO DAZA|  San José de Cúcuta|Norte de Santander|Internacional| 7.9274|-72.5116|AEROCIVIL -ORIENT...|        1920.0|       45.0|    0.0|   1027.0|        2013-04-28|   4D| Aerocivil|             91797.0|              54|        54001|
+| 92|  9BE| 000|           LAS VEGAS|      Paz de Ariporo|          Casanare|    Aeródromo| 6.0072|-71.2842|ALEIDA JERONIMO N...|         740.0|       15.0| 3500.0|    430.0|        2016-11-10|   1A|   Privado|            462527.0|              85|        85250|
+|860|  YPP| 000|      GERMAN ALBERTO|               Yopal|          Casanare|    Aeródromo| 5.1875|-72.3191|         CELTA LTDA.|         800.0|       15.0| 2000.0|    735.0|        2018-11-25|   1A|Fumigación|             45537.0|              85|        85001|
+|855|  VVU| 000|        SANTA ISABEL|       Villavicencio|              Meta|    Aeródromo| 3.9873|-73.2091|           EFA LTDA.|         800.0|       10.0| 2000.0|    689.0|        2018-11-27|   1A|Fumigación|            119198.0|              50|        50001|
+| 10|  7GD| 000|           VELASQUEZ|       Puerto Boyacá|            Boyacá|    Aeródromo| 5.9482|-74.4575|          MANSAROVAR|        1500.0|       18.0|10000.0|    617.0|        2016-11-25|   3C|   Privado|            987668.0|              15|        15572|
+|178|  9MO| 000|         SAN NICOLAS|           Tauramena|          Casanare|    Aeródromo| 4.4703|-72.4575|          ASAM LTDA.|         840.0|       10.0| 2000.0|    585.0|        2012-08-22|   1A|Fumigación|            244452.0|              85|        85410|
+|797|  TCO| 000|          LA FLORIDA|San Andrés de Tumaco|            Nariño|     Nacional| 1.8144| -78.749|           AEROCIVIL|        1600.0|       30.0|    0.0|     10.0|        1973-11-19|   3C| Aerocivil|            596754.0|              52|        52835|
+|374|  ELB| ELB|          LAS FLORES|            El Banco|         Magdalena|    Aeródromo| 9.0428|-73.9715|           AEROCIVIL|        1225.0|       28.0|19045.0|    110.0|        1996-09-15|   3B| Aerocivil|             58930.0|              47|        47245|
+| 75|  9AJ| 000|    SAN LUIS DE PACA|                Mitú|            Vaupés|    Aeródromo| 0.8744|-70.3464|GOBERNACION DEL V...|         424.0|       10.0| 1650.0|    590.0|        2011-09-19|   1A|   Público|            186305.0|              97|        97001|
+|203|  A03| 000|              FORTUL|              Fortul|            Arauca|    Aeródromo| 6.7817|-71.7791|           MUNICIPIO|         700.0|       13.0| 4000.0|    730.0|        2014-11-29|   1A|   Público|            575874.0|              81|        81300|
+| 62|  7NP| 000|          EL CAIRANO|      Santa Catalina|           Bolívar|    Aeródromo|10.7124|-75.2649|ENRIQUE MORALES N...|         215.0|       10.0|  400.0|     30.0|        2016-08-08|   UL|   Privado|             42644.0|              13|        13673|
+|177|  9MN| 000|   EL PEDRAL BONANZA|      Puerto Wilches|         Santander|    Aeródromo| 7.2417|-73.8151|    AEROPENORT LTDA.|         800.0|       10.0| 3000.0|    282.0|        2013-10-11|   1A|Fumigación|            883478.0|              68|        68575|
+|607|  NQU| NQU|       REYES MURILLO|               Nuquí|             Chocó|     Regional|  5.712|-77.2627|           AEROCIVIL|         930.0|       10.0|    0.0|     13.0|        2004-08-24|   1A| Aerocivil|            163264.0|              27|        27495|
+|268|  BMG| 000|      BARRANCO MINAS|      Barranco Minas|           Guainía|    Aeródromo| 3.4907|-69.8097|        DEPARTAMENTO|         900.0|       15.0|    0.0|    125.0|        1984-09-17|   1A|   Público|           1027931.0|              94|        94343|
+|170|  9MG| 000|          MADREVIEJA|             Nunchía|          Casanare|    Aeródromo| 5.4623|-71.9584| CELMIRA BARRAGAN F.|        1000.0|       10.0| 2000.0|    640.0|        2018-10-16|   1A|Fumigación|            314181.0|              85|        85225|
+|661|  PIP| RON|PAIPA JUAN JOSE R...|               Paipa|            Boyacá|    Aeródromo| 5.7644|-73.1057|           AEROCIVIL|        1700.0|       30.0|11400.0|   8205.0|        1996-02-30|   3C| Aerocivil|            202729.0|              15|        15516|
++---+-----+----+--------------------+--------------------+------------------+-------------+-------+--------+--------------------+--------------+-----------+-------+---------+------------------+-----+----------+--------------------+----------------+-------------+
+only showing top 20 rows
+
+Persistencia en base de datos: df_bd.write.csv("aeropuertos_procesado.csv")
+
+Con estos análisis ellos quieren respuestas para:
+ 
+El número de pasajeros transportados en un rango de fechas de aeropuertos Internacionales a Colombia.
+La carga transportada en un rango de fechas de aeropuertos Internacionales a Colombia. No hay datos de aeropuertos internacionales ni de vuelos de carga
+La carga desaprovechada en un rango de fechas de aeropuertos Internacionales a Colombia. No hay datos de aeropuertos internacionales ni de vuelos de carga
+El número de puestos desaprovechados en un rango de fechas de aeropuertos Internacionales a Colombia. No hay datos de aeropuertos internacionales ni de vuelos de carga
+El porcentaje de cobertura Internacional, por rango de fechas, nacional o regional por departamentos de Colombia. No hay datos de aeropuertos internacionales ni de vuelos de carga
+El número de pasajeros transportados en un rango de fechas de aeropuertos Nacionales de Colombia.
+La carga transportada en un rango de fechas de aeropuertos Nacionales de Colombia.
+La cantidad de pasajeros salientes y entrantes a través del tiempo por departamentos de Colombia.
+La cantidad de carga aérea saliente y entrante a través del tiempo por departamentos de Colombia.
+Visualizar la relación entre las características de infraestructura de cada aeropuerto y el número de vuelos. Cambio planteamiento del negocio, porque el tráfico y la capacidad no tienen relación con la pregunta que se quiere responder.
+ 
+Requieren preparación, como 
+Las fuentes adicionan información entre ellas y posible integrarlas.
+A nivel del perfilamiento de datos recuerde incluir el número de registros de cada tabla o archivo entregado y el periodo de tiempo entregado. 
+En el caso de las variables categóricas, debe indicar por cada valor, el número de registros y los valores faltantes. 
+Se recomienda incluir histogramas para describir mejor las variables entregadas. 
+Adicionalmente, a nivel de calidad de datos, debe incluir análisis de completitud y correctitud de los datos para responder a los requerimientos sugeridos.
+Criterios de evaluación
+Se revisará la completitud del perfilamiento de datos, la correctitud de los análisis relacionados con el perfilamiento y la viabilidad de los análisis propuestos. Adicionalmente, se revisará la completitud y correctitud del análisis de calidad de datos entregado y su concepto sobre preparación requerida para realizar los análisis sugeridos.
