@@ -1,5 +1,7 @@
 Informe del perfilamiento de las fuentes de datos entregadas
 
+![texto](https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-10-22%20at%208.00.01%20AM.png " grafica1")
+
 Sobre la fuente de datos Aeropuertos, tiene 292 registros, se presenta el resumen de las columnas númericas:
 
 +-------+-----------------+------------------+-------+------------------+----------+--------------------+
@@ -16,7 +18,8 @@ Sobre la fuente de datos Aeropuertos, tiene 292 registros, se presenta el resume
 +-------+-----------------+------------------+-------+------------------+----------+--------------------+
 
 
-Completitud
+* Completitud de 
+
 iata 209 - 28%
 
 propietario 3 - 0.9%
@@ -72,11 +75,10 @@ La carga transportada en un rango de fechas de aeropuertos Nacionales de Colombi
 La cantidad de pasajeros salientes y entrantes a través del tiempo por departamentos de Colombia.
 La cantidad de carga aérea saliente y entrante a través del tiempo por departamentos de Colombia.
 Visualizar la relación entre las características de infraestructura de cada aeropuerto y el número de vuelos. Cambio planteamiento del negocio, porque el tráfico y la capacidad no tienen relación con la pregunta que se quiere responder.
- 
-Informe del perfilamiento de las fuentes de datos entregadas:
+
+Análisis
 Las fuentes requieren de preparación para utilizarlas en la consultoría, se adicionan información entre ellas y es posible integrarlas. 
 
-A nivel del perfilamiento de datos recuerde incluir el número de registros de cada tabla o archivo entregado y el periodo de tiempo entregado. 
 En el caso de las variables categóricas, debe indicar por cada valor, el número de registros y los valores faltantes. 
 Se recomienda incluir histogramas para describir mejor las variables entregadas. 
 Adicionalmente, a nivel de calidad de datos, debe incluir análisis de completitud y correctitud de los datos para responder a los requerimientos sugeridos.
