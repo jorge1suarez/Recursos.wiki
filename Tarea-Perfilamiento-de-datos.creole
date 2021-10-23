@@ -1,8 +1,6 @@
-Informe del perfilamiento de las fuentes de datos entregadas
+**Informe del perfilamiento de las fuentes de datos entregadas**
 
-![texto](https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-10-22%20at%208.00.01%20AM.png " grafica1")
-
-Sobre la fuente de datos Aeropuertos, tiene 292 registros, se presenta el resumen de las columnas númericas:
+1. Sobre la fuente de datos Aeropuertos, tiene 292 registros, se presenta el resumen de las columnas númericas:
 
 +-------+-----------------+------------------+-------+------------------+----------+--------------------+
 |summary|   longitud_pista|       ancho_pista|   pbmo|         elevacion|resolucion|numero_vuelos_origen|
@@ -17,8 +15,179 @@ Sobre la fuente de datos Aeropuertos, tiene 292 registros, se presenta el resume
 |    max|           3800.0|              75.0|    NaN|            9740.0|       nan|                 NaN|
 +-------+-----------------+------------------+-------+------------------+----------+--------------------+
 
+Resumen de las columnas categóricas
 
-* Completitud de 
++----------------+-----+
+|          nombre|count|
++----------------+-----+
+|         ARMENIA|    1|
+|       SAN PABLO|    1|
+|      MADREVIEJA|    2|
+|           ATACO|    1|
+|       EL MEDANO|    1|
+|        COROCORA|    1|
+|      BERASTEGUI|    1|
+|    CAMPO ALEGRE|    1|
+|      HATO VIEJO|    2|
+|       YARIGUIES|    2|
+|      VANGUARDIA|    1|
+|      SAN FELIPE|    2|
+|          JULIAN|    1|
+|      LA FLORIDA|    2|
+|HACIENDA LA JOYA|    1|
+|     NAVAS PARDO|    1|
+|      HORIZONTES|    1|
+|     SANTA CLARA|    1|
+|    LA SALVACION|    1|
+|      EL CAFUCHE|    2|
++----------------+-----+
+only showing top 20 rows
+
++--------------------+-----+
+|           municipio|count|
++--------------------+-----+
+|             Condoto|    1|
+|             Palermo|    1|
+|            Montería|    1|
+|            Pailitas|    1|
+|                Mitú|    6|
+|             Riofrío|    1|
+|        Bugalagrande|    1|
+|         Montelíbano|    1|
+|              Amalfi|    2|
+|San Luis de Palenque|    4|
+|       Santa Rosalía|    1|
+|               Pasto|    1|
+|            Trinidad|    9|
+|               Neiva|    2|
+|              Ibagué|    1|
+|              Aldana|    1|
+|            Cumaribo|    6|
+|     Barrancabermeja|    2|
+|       Puerto Gaitán|    9|
+|           Aguachica|    1|
++--------------------+-----+
+only showing top 20 rows
+
++------------------+-----+
+|      departamento|count|
++------------------+-----+
+|      Cundinamarca|    2|
+|         Antioquia|    9|
+|Norte de Santander|    5|
+|         Santander|   14|
+|         Atlántico|    2|
+|          Casanare|   82|
+|             Huila|    4|
+|           Bolívar|    8|
+|         Magdalena|    7|
+|   Valle del Cauca|   10|
+|         Risaralda|    2|
+|             Sucre|    4|
+|        La Guajira|    2|
+|            Tolima|   17|
+|          Guaviare|    1|
+|           Vichada|   13|
+|             Cauca|    4|
+|              Meta|   35|
+|             Cesar|    8|
+|           Córdoba|    7|
++------------------+-----+
+only showing top 20 rows
+
++-------------+-----+
+|    categoria|count|
++-------------+-----+
+|     Nacional|   21|
+|Internacional|   14|
+|    Aeródromo|  231|
+|     Regional|   26|
++-------------+-----+
+
++--------------------+-----+
+|         propietario|count|
++--------------------+-----+
+|     GUAICARAMO S.A.|    1|
+|JOSE NELSON PEREZ R.|    2|
+|            CEPCOLSA|    1|
+|SOCIEDAD COLOMBIA...|    1|
+|KLAUS PUTH ARANGUREN|    1|
+|FARCA S.A. - COMO...|    1|
+|MAURICIO TORRES C...|    1|
+|JORGE AGUDELO RES...|    1|
+|             SAO E.U|    1|
+|LUIS F. CASTILLO ...|    1|
+|ANDRES CARVAJAL M...|    2|
+|ELIZABETH CRUZ BULLA|    1|
+|           MUNICIPIO|   32|
+|INGENIO PICHICHI ...|    1|
+|SANTIAGO PULIDO NIÑO|    2|
+|   REGULO GAMA OJEDA|    1|
+|      GLORIA L.TIUSO|    1|
+| CELMIRA BARRAGAN F.|    4|
+|          SAAC S.A.S|    2|
+|          ASA S EN C|    1|
++--------------------+-----+
+only showing top 20 rows
+
++--------------------+-----+
+|          explotador|count|
++--------------------+-----+
+|     GUAICARAMO S.A.|    1|
+|     CONCESION-SACSA|    2|
+|            CEPCOLSA|    1|
+|KLAUS PUTH ARANGUREN|    1|
+| ROBERTO C. RIAÑO P.|    1|
+|   PAULA ANDREA CANO|    1|
+|           FIBA S.A.|    1|
+|LUIS F. CASTILLO ...|    1|
+|   AEROCLUB DEL META|    2|
+|ANDRES CARVAJAL M...|    2|
+|MONICA COLOMBIA LTDA|    1|
+|ING.RISARALDA-ASO...|    2|
+|         CELTA LTDA.|    6|
+|           MUNICIPIO|   26|
+|       AEROTEC LTDA.|    2|
+| CELMIRA BARRAGAN F.|    2|
+|          SAAC S.A.S|    3|
+|     AGROTEMPO LTDA.|    1|
+|    AEROPENORT LTDA.|    5|
+|INCAUCA.S.A. - AS...|    2|
++--------------------+-----+
+only showing top 20 rows
+
++-----+-----+
+|clase|count|
++-----+-----+
+|   1A|  173|
+|   1C|    3|
+|   3B|    5|
+|   UL|   21|
+|   0B|    1|
+|   4C|    9|
+|   4E|    3|
+|   2A|   17|
+|   3C|   31|
+|   2B|    9|
+|   4A|    1|
+|   3A|    2|
+|   1B|    1|
+|   4D|    5|
+|   2C|   11|
++-----+-----+
+
++----------+-----+
+|      tipo|count|
++----------+-----+
+|   Público|   49|
+|   Privado|   69|
+|Fumigación|   94|
+| Aerocivil|   80|
++----------+-----+
+
+**Completitud de columnas categóricas y númericas**
+
+Las columnas con datos faltantes son: 
 
 iata 209 - 28%
 
@@ -33,7 +202,8 @@ fecha_vigencia 221 - 24%
 numero_vuelos_origen 71 - 75%
 
 
-PREPROCESAMIENTO
+**PREPROCESAMIENTO**
+
 Reemplazo de valores nulos y selección de subconjunto de columnas según las preguntas de negocio
 +---+-----+----+--------------------+--------------------+------------------+-------------+-------+--------+--------------------+--------------+-----------+-------+---------+------------------+-----+----------+--------------------+----------------+-------------+
 |_c0|sigla|iata|              nombre|           municipio|      departamento|    categoria|latitud|longitud|          explotador|longitud_pista|ancho_pista|   pbmo|elevacion|fecha_construccion|clase|      tipo|numero_vuelos_origen|gcd_departamento|gcd_municipio|
@@ -65,29 +235,263 @@ Persistencia en base de datos: df_bd.write.csv("aeropuertos_procesado.csv")
 
 Con estos análisis ellos quieren respuestas para:
  
-El número de pasajeros transportados en un rango de fechas de aeropuertos Internacionales a Colombia.
-La carga transportada en un rango de fechas de aeropuertos Internacionales a Colombia. No hay datos de aeropuertos internacionales ni de vuelos de carga.
-La carga desaprovechada en un rango de fechas de aeropuertos Internacionales a Colombia. No hay datos de aeropuertos internacionales ni de vuelos de carga.
-El número de puestos desaprovechados en un rango de fechas de aeropuertos Internacionales a Colombia. No hay datos de aeropuertos internacionales ni de vuelos de carga.
-El porcentaje de cobertura Internacional, por rango de fechas, nacional o regional por departamentos de Colombia. No hay datos de aeropuertos internacionales ni de vuelos de carga.
-El número de pasajeros transportados en un rango de fechas de aeropuertos Nacionales de Colombia.
-La carga transportada en un rango de fechas de aeropuertos Nacionales de Colombia.
-La cantidad de pasajeros salientes y entrantes a través del tiempo por departamentos de Colombia.
-La cantidad de carga aérea saliente y entrante a través del tiempo por departamentos de Colombia.
-Visualizar la relación entre las características de infraestructura de cada aeropuerto y el número de vuelos. Cambio planteamiento del negocio, porque el tráfico y la capacidad no tienen relación con la pregunta que se quiere responder.
-
 Análisis
 Las fuentes requieren de preparación para utilizarlas en la consultoría, se adicionan información entre ellas y es posible integrarlas. 
-
-En el caso de las variables categóricas, debe indicar por cada valor, el número de registros y los valores faltantes. 
-Se recomienda incluir histogramas para describir mejor las variables entregadas. 
-Adicionalmente, a nivel de calidad de datos, debe incluir análisis de completitud y correctitud de los datos para responder a los requerimientos sugeridos.
 Criterios de evaluación
 Se revisará la completitud del perfilamiento de datos, la correctitud de los análisis relacionados con el perfilamiento y la viabilidad de los análisis propuestos. Adicionalmente, se revisará la completitud y correctitud del análisis de calidad de datos entregado y su concepto sobre preparación requerida para realizar los análisis sugeridos.
 
-A nivel del perfilamiento de datos recuerde incluir el número de registros de cada tabla o archivo entregado y el periodo de tiempo entregado. Para cada campo, incluir una descripción en texto y estadísticas del mismo. En el caso de variables numéricas, debe incluir el valor mínimo, máximo, media, mediana, desviación estándar y valores faltantes. En el caso de las variables categóricas, debe indicar por cada valor, el número de registros y los valores faltantes. Se recomienda incluir histogramas para describir mejor las variables entregadas. Adicionalmente, a nivel de calidad de datos, debe incluir análisis de completitud y correctitud de los datos para responder a los requerimientos sugeridos.
 
-Nota1: Incluir en la entrega el enlace (link) de la wiki donde registró lo solicitado en esta tarea con las actividades realizadas dentro de las fechas establecidas
+**1. Sobre la fuente de datos Vuelos, tiene 67599 registros, se presenta la exploración del Dataframe:
 
-Criterios de evaluación
-Se revisará la completitud del perfilamiento de datos, la correctitud de los análisis relacionados con el perfilamiento y la viabilidad de los análisis propuestos. Adicionalmente, se revisará la completitud y correctitud del análisis de calidad de datos entregado y su concepto sobre preparación requerida para realizar los análisis sugeridos.
++----+---+------+-------+-----------+----------+-------+--------------------+------+------+--------------+---------+------------------+
+| ano|mes|origen|destino|tipo_equipo|tipo_vuelo|trafico|             empresa|vuelos|sillas|carga_ofrecida|pasajeros|       carga_bordo|
++----+---+------+-------+-----------+----------+-------+--------------------+------+------+--------------+---------+------------------+
+|2012|  1|   BOG|    CUC|       BE20|         T|      N|             RIO SUR|   1.0|   0.0|           0.0|      4.0|             100.0|
+|2013|  5|   UIB|    BOG|       DH8D|         R|      N|               AIRES|  30.0|1110.0|       24000.0|    873.0|            4222.0|
+|2013| 10|   IBE|    BOG|       DH8D|         R|      N|               AIRES|  98.0|3626.0|       56056.0|   2866.0|           2323.75|
+|2012|  4|   FLA|    BOG|       JS32|         T|      N|         SARPA S.A.S|   1.0|   0.0|           0.0|      4.0|               0.0|
+|2013|  7|   CUC|    AUC|       C402|         T|      N|AEROCHARTER ANDIN...|   1.0|   0.0|           0.0|      nan|             180.0|
+|2012|  3|   CUC|    OCV|       C303|         T|      N|AEROCHARTER ANDIN...|   6.0|   0.0|           0.0|      6.0|               0.0|
+|2013| 11|   7NS|    BOG|       B190|         T|      N|         SEARCA S.A.|   nan|   nan|           0.0|    149.0|             880.0|
+|2010|  6|   AUC|    TME|       C206|         T|      N|                SAER|   1.0|   0.0|           0.0|      2.0|              50.0|
+|2010|  4|   CLO|    BOG|       D328|         R|      N|SERVICIO AEREO A ...|   3.0|  96.0|        7078.5|      2.0|               0.0|
+|2013|  5|   BOG|    CLO|       JS32|         T|      N|         SARPA S.A.S|   1.0|   0.0|           0.0|     10.0|               0.0|
+|2013| 12|   MVP|    VVC|       AT72|         R|      N|SERVICIO AEREO A ...|   9.0| 621.0|       18000.0|    569.0|               0.0|
+|2013|  4|   BOG|    IPI|       D328|         R|      N|SERVICIO AEREO A ...|  13.0| 416.0|       19500.0|      nan|               0.0|
+|2012|  6|   BOG|    FLA|       JS32|         T|      N|         SARPA S.A.S|   4.0|   nan|           0.0|     11.0|               0.0|
+|2011|  6|   NVA|    BOG|       BE20|         T|      N|         SEARCA S.A.|   2.0|   0.0|           0.0|     11.0|              40.0|
+|2010|  5|   BOG|    CTG|        M83|         R|      N|                 SAM|   1.0| 142.0|        7211.0|    107.0|              34.0|
+|2010| 11|   BOG|    VVC|       AN32|         T|      N| AER CARIBE LIMITADA|   2.0|   0.0|           0.0|      0.0|1687.3999999999999|
+|2013|  5|   EYP|    AUC|       JS32|         T|    nan|         SARPA S.A.S|   nan|   0.0|           0.0|     18.0|               0.0|
+|2013| 11|   PUU|    BOG|       AT72|         R|      N|SERVICIO AEREO A ...|   1.0|  70.0|        2000.0|     29.0|               0.0|
+|2011| 10|   BOG|    CLO|       C560|         T|      N|     CENTRAL CHARTER|   4.0|   0.0|           0.0|      8.0|               0.0|
+|2012| 10|   BOG|    ADZ|       BE9L|         T|      N|             RIO SUR|   1.0|   0.0|           0.0|      2.0|             100.0|
++----+---+------+-------+-----------+----------+-------+--------------------+------+------+--------------+---------+------------------+
+only showing top 20 rows
+
+
+Resumen de las columnas númericas
+
++-------+------+------------------+---------+------------------+
+|summary|sillas|    carga_ofrecida|pasajeros|       carga_bordo|
++-------+------+------------------+---------+------------------+
+|  count| 67599|             67599|    67599|             67599|
+|   mean|   NaN| 46758.48664891492|      NaN| 5325.677899968939|
+| stddev|   NaN|230667.33670267835|      NaN|23415.901919555745|
+|    min|     0|               0.0|        0|               0.0|
+|    25%|   0.0|               0.0|      2.0|               0.0|
+|    50%|   0.0|               0.0|     10.0|             110.0|
+|    75%| 498.0|            9000.0|    313.0|            1335.0|
+|    max|   nan|         7361385.0|      nan|         1062015.0|
++-------+------+------------------+---------+------------------+
+
+Valores faltantes por columna
++---+---+------+-------+-----------+----------+-------+-------+------+------+--------------+---------+-----------+
+|ano|mes|origen|destino|tipo_equipo|tipo_vuelo|trafico|empresa|vuelos|sillas|carga_ofrecida|pasajeros|carga_bordo|
++---+---+------+-------+-----------+----------+-------+-------+------+------+--------------+---------+-----------+
+|  0|  0|     0|      0|          0|         0|    894|      0|  1582|  4017|             0|     3483|          0|
++---+---+------+-------+-----------+----------+-------+-------+------+------+--------------+---------+-----------+
+
+Resumen de las columnas catagóricas
+
++----+-----+
+| ano|count|
++----+-----+
+|2013|18933|
+|2012|17231|
+|2010|15020|
+|2011|16415|
++----+-----+
+
++---+-----+
+|mes|count|
++---+-----+
+| 12| 6420|
+|  1| 5002|
+|  6| 5919|
+|  3| 5546|
+|  5| 5566|
+|  9| 5548|
+|  4| 5298|
+|  8| 5787|
+|  7| 5609|
+| 10| 6077|
+| 11| 5561|
+|  2| 5266|
++---+-----+
+
++------+-----+
+|origen|count|
++------+-----+
+|   9CL|    1|
+|   9AB|   22|
+|   9CG|   75|
+|   OTU|   42|
+|   NVA| 2641|
+|   RVE|  424|
+|   9BB|   74|
+|   9BI|    5|
+|   ACD|   76|
+|   YPP|    1|
+|   PUU| 1088|
+|   URR|    2|
+|   A01|   13|
+|   VGP|  840|
+|   ARQ|    5|
+|   AFI|    2|
+|   7HB|   57|
+|   9CZ|    1|
+|   PVA|  180|
+|   IGO|    8|
++------+-----+
+only showing top 20 rows
+
+
++-------+-----+
+|destino|count|
++-------+-----+
+|    9CL|    1|
+|    7HC|    2|
+|    9AB|   39|
+|    9CG|   77|
+|    OTU|   32|
+|    NVA| 2537|
+|    RVE|  448|
+|    9BB|   60|
+|    9CD|    3|
+|    9BI|    3|
+|    ACD|   87|
+|    PUU| 1075|
+|    URR|    5|
+|    A01|   20|
+|    VGP|  797|
+|    ARQ|    6|
+|    AFI|    1|
+|    7HB|   45|
+|    9CZ|    3|
+|    PVA|  189|
++-------+-----+
+only showing top 20 rows
+
+
++-----------+-----+
+|tipo_equipo|count|
++-----------+-----+
+|       BE30|  233|
+|       B762|   76|
+|       G200|   33|
+|       F100|   36|
+|        727|  170|
+|       E300|   10|
+|       B742|    1|
+|       A332|   72|
+|       C340|  159|
+|       B772|    3|
+|       JS32| 2406|
+|        DH6|   16|
+|       MD83|   16|
+|        B90|    9|
+|       E190| 1219|
+|       BE40| 1069|
+|       E170| 1274|
+|       PA34| 5808|
+|       A319|  840|
+|       C208| 1093|
++-----------+-----+
+only showing top 20 rows
+
+
++----------+-----+
+|tipo_vuelo|count|
++----------+-----+
+|         T|41371|
+|         C|  605|
+|         A| 1531|
+|         R|24092|
++----------+-----+
+
++-------+-----+
+|trafico|count|
++-------+-----+
+|    nan|  894|
+|      N|66705|
++-------+-----+
+
++--------------------+-----+
+|             empresa|count|
++--------------------+-----+
+|VERTICAL DE AVIAC...|   80|
+|             HELICOL|   18|
+|AERO TAXI GUAYMAR...|  497|
+|        AIR COLOMBIA|  583|
+|             ALIANSA|  112|
+|CHARTER DEL CARIB...|  153|
+|         SEARCA S.A.| 8522|
+|         AEROMENEGUA|  841|
+|AEROEXPRESO DEL P...|  539|
+|              TAERCO|   21|
+|    TAMPA CARGO S.A.|  108|
+|               TAXCO|    5|
+|CENTURION AIR CAR...|    2|
+|                 TAC| 1737|
+|           AEROSUCRE|  934|
+|              CONDOR|  107|
+|   LASER AEREO S.A.S|  374|
+|        HELI JET SAS|  369|
+|                SAER| 5526|
+|SERVICIO AEREO A ...| 6955|
++--------------------+-----+
+only showing top 20 rows
+
+Valores faltantes por columna
++---+---+------+-------+-----------+----------+-------+-------+------+------+--------------+---------+-----------+
+|ano|mes|origen|destino|tipo_equipo|tipo_vuelo|trafico|empresa|vuelos|sillas|carga_ofrecida|pasajeros|carga_bordo|
++---+---+------+-------+-----------+----------+-------+-------+------+------+--------------+---------+-----------+
+|  0|  0|     0|      0|          0|         0|    894|      0|  1582|  4017|             0|     3483|          0|
++---+---+------+-------+-----------+----------+-------+-------+------+------+--------------+---------+-----------+
+
+**Completitud de columnas categóricas y númericas**
+
+Las columnas con datos faltantes son: 
+
+trafico 894 - 28%
+
+vuelos 1582 - 0.9%
+
+sillas 4017 - 0.8%
+
+pasajeros 3483 - 0.9%
+
+
+
+
+PREPROCESAMIENTO
+Reemplazo de valores nulos y selección de subconjunto de columnas según las preguntas de negocio
++----+---+------+-------+------+------+--------------+---------+------------------+
+| ano|mes|origen|destino|vuelos|sillas|carga_ofrecida|pasajeros|       carga_bordo|
++----+---+------+-------+------+------+--------------+---------+------------------+
+|2012|  1|   BOG|    CUC|   1.0|   0.0|           0.0|      4.0|             100.0|
+|2013|  5|   UIB|    BOG|  30.0|1110.0|       24000.0|    873.0|            4222.0|
+|2013| 10|   IBE|    BOG|  98.0|3626.0|       56056.0|   2866.0|           2323.75|
+|2012|  4|   FLA|    BOG|   1.0|   0.0|           0.0|      4.0|               0.0|
+|2013|  7|   CUC|    AUC|   1.0|   0.0|           0.0|      0.0|             180.0|
+|2012|  3|   CUC|    OCV|   6.0|   0.0|           0.0|      6.0|               0.0|
+|2013| 11|   7NS|    BOG|   0.0|   0.0|           0.0|    149.0|             880.0|
+|2010|  6|   AUC|    TME|   1.0|   0.0|           0.0|      2.0|              50.0|
+|2010|  4|   CLO|    BOG|   3.0|  96.0|        7078.5|      2.0|               0.0|
+|2013|  5|   BOG|    CLO|   1.0|   0.0|           0.0|     10.0|               0.0|
+|2013| 12|   MVP|    VVC|   9.0| 621.0|       18000.0|    569.0|               0.0|
+|2013|  4|   BOG|    IPI|  13.0| 416.0|       19500.0|      0.0|               0.0|
+|2012|  6|   BOG|    FLA|   4.0|   0.0|           0.0|     11.0|               0.0|
+|2011|  6|   NVA|    BOG|   2.0|   0.0|           0.0|     11.0|              40.0|
+|2010|  5|   BOG|    CTG|   1.0| 142.0|        7211.0|    107.0|              34.0|
+|2010| 11|   BOG|    VVC|   2.0|   0.0|           0.0|      0.0|1687.3999999999999|
+|2013|  5|   EYP|    AUC|   0.0|   0.0|           0.0|     18.0|               0.0|
+|2013| 11|   PUU|    BOG|   1.0|  70.0|        2000.0|     29.0|               0.0|
+|2011| 10|   BOG|    CLO|   4.0|   0.0|           0.0|      8.0|               0.0|
+|2012| 10|   BOG|    ADZ|   1.0|   0.0|           0.0|      2.0|             100.0|
++----+---+------+-------+------+------+--------------+---------+------------------+
+only showing top 20 rows
+
+Persistencia en base de datos
+df_bd.write.csv("vuelos_procesado.csv")
