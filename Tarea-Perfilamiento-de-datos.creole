@@ -185,6 +185,13 @@ only showing top 20 rows
 | Aerocivil|   80|
 +----------+-----+
 
+Valores faltantes por columna
+
+|_c0|sigla|iata|nombre|municipio|departamento|categoria|latitud|longitud|propietario|explotador|longitud_pista|ancho_pista|pbmo|elevacion|resolucion|fecha_construccion|fecha_vigencia|clase|tipo|numero_vuelos_origen|gcd_departamento|gcd_municipio|
++---+-----+----+------+---------+------------+---------+-------+--------+-----------+----------+--------------+-----------+----+---------+----------+------------------+--------------+-----+----+--------------------+----------------+-------------+
+|  0|    0| 209|     0|        0|           0|        0|      0|       0|          3|         0|             0|          0|  55|        0|         6|                 0|           221|    0|   0|                  71|               0|            0|
++---+-----+----+------+---------+------------+---------+-------+--------+-----------+----------+--------------+-----------+----+---------+----------+------------------+--------------+-----+----+--------------------+----------------+-------------+
+
 **Completitud de columnas categóricas y númericas**
 
 Las columnas con datos faltantes son: 
@@ -454,13 +461,13 @@ Valores faltantes por columna
 
 Las columnas con datos faltantes son: 
 
-trafico 894 - 28%
+trafico 894 - 0.98%
 
-vuelos 1582 - 0.9%
+vuelos 1582 - 0.97%
 
-sillas 4017 - 0.8%
+sillas 4017 - 0.94%
 
-pasajeros 3483 - 0.9%
+pasajeros 3483 - 0.94%
 
 
 
