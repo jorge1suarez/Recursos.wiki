@@ -274,6 +274,7 @@ only showing top 20 rows
 Persistencia en base de datos: df_bd.write.csv("aeropuertos_procesado.csv")
  
 Análisis
+
 Las fuentes requieren de preparación para utilizarlas en la consultoría, se adicionan información entre ellas y es posible integrarlas. 
 Se realizo perfilamiento de datos, reportando la completitud y la correctitud.
 
@@ -532,8 +533,52 @@ only showing top 20 rows
 Persistencia en base de datos
 df_bd.write.csv("vuelos_procesado.csv")
 
+**Revise y utilice los archivos que considere necesarios diferentes a los anteriores**
+
+Exploración del Dataframe Internacional
++------------------+-------+-------+-------+-------+-------+-------+-------+-------+-------+------+
+|      Departamento|   2012|   2013|   2014|   2015|   2016|   2017|   2018|   2019|   2020|  2021|
++------------------+-------+-------+-------+-------+-------+-------+-------+-------+-------+------+
+|         ANTIOQUIA| 450470| 519267| 584099| 661271| 769848| 777993| 872582| 968130| 297050|334757|
+|         ATL�NTICO| 111892| 118013| 122759| 135583| 153323| 151720| 162361| 164226|  56866| 71644|
+|     BOGOT�, D. C.|2551406|2946138|3328773|3669940|3796596|4078369|4465741|4474847|1106222|817447|
+|           BOL�VAR| 174916| 197324| 221006| 259358| 327130| 361824| 485464| 519132| 150069|114150|
+|            CALDAS|   5572|   6255|   4681|   5536|   5494|   5466|   5060|   2432|      0|     0|
+|           CAQUET�|    157|    127|    105|    152|    157|    172|    211|    123|      0|     0|
+|             CAUCA|    808|    960|   1037|    973|   1204|   1413|   1375|    481|      0|     0|
+|             CESAR|   2493|   2429|   2339|   2440|   2640|   2826|   3489|   4492|    921|   427|
+|           C�RDOBA|   3898|   3943|   3620|   3899|   4617|   4801|   5203|   6421|   2042|  1104|
+|             CHOC�|      0|      1|      3|      0|      0|      0|      0|      0|      0|     0|
+|             HUILA|   2284|   2391|   2397|   2675|   2706|   3201|   3156|   1913|     13|     0|
+|        LA GUAJIRA|   3256|   2671|    834|    588|    567|    890|   1197|   3340|   1172|   590|
+|         MAGDALENA|   7071|   6601|   6284|   6841|   8140|  10471|  11446|  16817|   4169|  1815|
+|              META|      3|      8|    161|    492|    405|    375|    617|    643|      0|     0|
+|            NARI�O|   1876|   1764|   1808|   2903|   2958|   3215|   4268|   4635|    937|   455|
+|NORTE DE SANTANDER|  16392|  17837|  25342|  24566|  19069|  18030|  24711|  37060|  12932|  8966|
+|           QUIND�O|  27110|  27429|  25640|  30354|  43698|  43201|  41883|  40156|  12456| 15251|
+|         RISARALDA|  70787|  79415|  86163|  91310| 100880|  96385| 111674| 122009|  35754| 37474|
+|         SANTANDER|  38495|  40863|  42623|  46069|  45225|  41791|  47102|  49343|  13773| 17879|
+|             SUCRE|      0|      0|      0|      0|      0|      0|     50|    310|      0|     0|
++------------------+-------+-------+-------+-------+-------+-------+-------+-------+-------+------+
+only showing top 20 rows
+
+Resumen de las columnas númericas
++-------+------------------+------------------+
+|summary|              2012|              2013|
++-------+------------------+------------------+
+|  count|                27|                27|
+|   mean|142066.59259259258|161752.40740740742|
+| stddev| 493380.1776910798| 569658.3685990603|
+|    min|                 0|                 0|
+|    25%|               157|               222|
+|    50%|              3256|              2671|
+|    75%|             38495|             40863|
+|    max|           2551406|           2946138|
++-------+------------------+------------------+
+
 Análisis
+
 Las fuentes requieren de preparación para utilizarlas en la consultoría, se adicionan información entre ellas y es posible integrarlas. 
 Se realizo perfilamiento de datos, reportando la completitud y la correctitud.
 
-
+{{https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-10-23%20at%208.49.49%20PM.png|Imagen1}}
