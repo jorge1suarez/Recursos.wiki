@@ -500,6 +500,11 @@ sillas 4017 - 0.94%
 
 pasajeros 3483 - 0.94%
 
+**Correctitud**
+
+La información corresponde al periodo 2010- 2013, como se indico al suministro.
+
+
 
 **PREPROCESAMIENTO**
 
@@ -579,6 +584,6 @@ Resumen de las columnas númericas
 Análisis
 
 Las fuentes requieren de preparación para utilizarlas en la consultoría, se adicionan información entre ellas y es posible integrarlas. 
-Se realizo perfilamiento de datos, reportando la completitud y la correctitud.
+Se realizo perfilamiento de datos, reportando la completitud y la correctitud. 
 
 {{https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-10-23%20at%208.49.49%20PM.png|Imagen1}}
