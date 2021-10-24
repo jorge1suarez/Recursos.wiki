@@ -209,6 +209,39 @@ fecha_vigencia 221 - 24%
 numero_vuelos_origen 71 - 75%
 
 
+**Correctitud de los datos**
+
+La información de aeropuertos suministrados refería construidos antes de 2013, pero se encuentran valores de otros años:
+
+Value	Count	Frequency (%)	 
+1987-02-02	14	4.8%	 
+2006-10-27	11	3.8%	 
+2013-05-16	9	3.1%	 
+2013-09-06	6	2.1%	 
+2012-08-16	6	2.1%	 
+1968-05-17	5	1.7%	 
+1967-06-05	4	1.4%	 
+1997-09-16	4	1.4%	 
+2013-04-26	4	1.4%	 
+2013-06-20	4	1.4%	 
+Other values (184)	225	77.1%	
+
+La variable fecha_vigencia también presenta valores de años diferentes a los referidos a los suministrados:
+
+Value	Count	Frequency (%)
+2016-11-07	8	2.7%	 
+2015-08-05	4	1.4%	 
+2016-05-03	3	1.0%	 
+2017-01-09	2	0.7%	 
+2015-12-03	2	0.7%	 
+2016-08-01	2	0.7%	 
+2016-05-07	2	0.7%	 
+2015-12-22	1	0.3%	 
+2016-01-09	1	0.3%	 
+2018-11-17	1	0.3%	 
+Other values (45)	45	15.4%	 
+(Missing)	221	75.7%	
+
 **PREPROCESAMIENTO**
 
 Reemplazo de valores nulos y selección de subconjunto de columnas según las preguntas de negocio
@@ -239,13 +272,10 @@ Reemplazo de valores nulos y selección de subconjunto de columnas según las pr
 only showing top 20 rows
 
 Persistencia en base de datos: df_bd.write.csv("aeropuertos_procesado.csv")
-
-Con estos análisis ellos quieren respuestas para:
  
 Análisis
 Las fuentes requieren de preparación para utilizarlas en la consultoría, se adicionan información entre ellas y es posible integrarlas. 
-Criterios de evaluación
-Se revisará la completitud del perfilamiento de datos, la correctitud de los análisis relacionados con el perfilamiento y la viabilidad de los análisis propuestos. Adicionalmente, se revisará la completitud y correctitud del análisis de calidad de datos entregado y su concepto sobre preparación requerida para realizar los análisis sugeridos.
+Se realizo perfilamiento de datos, reportando la completitud y la correctitud.
 
 
 **1. Sobre la fuente de datos Vuelos, tiene 67599 registros, se presenta la exploración del Dataframe:
@@ -470,9 +500,8 @@ sillas 4017 - 0.94%
 pasajeros 3483 - 0.94%
 
 
+**PREPROCESAMIENTO**
 
-
-PREPROCESAMIENTO
 Reemplazo de valores nulos y selección de subconjunto de columnas según las preguntas de negocio
 +----+---+------+-------+------+------+--------------+---------+------------------+
 | ano|mes|origen|destino|vuelos|sillas|carga_ofrecida|pasajeros|       carga_bordo|
@@ -502,3 +531,9 @@ only showing top 20 rows
 
 Persistencia en base de datos
 df_bd.write.csv("vuelos_procesado.csv")
+
+Análisis
+Las fuentes requieren de preparación para utilizarlas en la consultoría, se adicionan información entre ellas y es posible integrarlas. 
+Se realizo perfilamiento de datos, reportando la completitud y la correctitud.
+
+
