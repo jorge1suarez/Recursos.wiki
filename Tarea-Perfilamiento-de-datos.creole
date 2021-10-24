@@ -1,6 +1,6 @@
 **Informe del perfilamiento de las fuentes de datos entregadas**
 
-1. Sobre la fuente de datos Aeropuertos, tiene 292 registros, se presenta el resumen de las columnas númericas:
+**1. Sobre la fuente de datos Aeropuertos, tiene 292 registros, se presenta el resumen de las columnas númericas:
 
 +-------+-----------------+------------------+-------+------------------+----------+--------------------+
 |summary|   longitud_pista|       ancho_pista|   pbmo|         elevacion|resolucion|numero_vuelos_origen|
@@ -534,6 +534,8 @@ df_bd.write.csv("vuelos_procesado.csv")
 
 **Revise y utilice los archivos que considere necesarios diferentes a los anteriores**
 
+Se realizo una busqueda inicial de fuentes de datos para resolver las preguntas relacionadas a información sobre vuelos internacionales, encontrando:
+
 Exploración del Dataframe Internacional
 +------------------+-------+-------+-------+-------+-------+-------+-------+-------+-------+------+
 |      Departamento|   2012|   2013|   2014|   2015|   2016|   2017|   2018|   2019|   2020|  2021|
@@ -578,6 +580,6 @@ Resumen de las columnas númericas
 Análisis
 
 Las fuentes requieren de preparación para utilizarlas en la consultoría, se adicionan información entre ellas y es posible integrarlas. 
-Se realizo perfilamiento de datos, reportando la completitud y la correctitud. 
+Se realizo perfilamiento de datos, reportando la completitud y la correctitud. Con las fuentes iniciales dada la ausencia de datos sobre vuelos internacionales no es posible responder 
 
 {{https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-10-23%20at%208.49.49%20PM.png|Imagen1}}
