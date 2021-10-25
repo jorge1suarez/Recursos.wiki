@@ -7,3 +7,5 @@ El tablero permita visualizar análisis de vuelos de pasajeros y carga por tiemp
 https://uniandes.padlet.org/miadvirtualmde/n8xfi7ygws6ka5u
 
 ![I1](https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-10-24%20at%2011.01.34%20PM.png)
+
+![I2](https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-10-24%20at%2011.01.42%20PM.png)
