@@ -5,3 +5,4 @@ Para la construcción del tablero de control después del perifilamiento y anál
 Los KPIs seleccionados fueron el desaprovechamiento de sillas en vuelos nacionales y de capacidad de carga no transportada por periodo de tiempo, resaltando en tres categorías por color la relación con respecto al promedio.
 
 https://uniandes.padlet.org/miadvirtualmde/n8xfi7ygws6ka5u
+
