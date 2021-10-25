@@ -15,7 +15,11 @@
 |    max|           3800.0|              75.0|    NaN|            9740.0|       nan|                 NaN|
 +-------+-----------------+------------------+-------+------------------+----------+--------------------+
 
+longitud_pista
 {{https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-10-24%20at%2011.35.30%20PM.png|Longitud pista}}
+
+ancho_pista
+{{https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-10-24%20at%2011.36.11%20PM.png|ancho pista}}
 
 Resumen de las columnas categóricas
 
