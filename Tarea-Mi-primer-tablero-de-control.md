@@ -1,7 +1,7 @@
 Informe sobre el proceso de construcción del tablero de control
 
-Para la construcción del tablero de control después del perifilamiento y análisis
+Para la construcción del tablero de control después del perifilamiento y análisis de datos, se encontraron como retos la integración de los análisis requeridos con los datos disponibles en las fuentes suministradas, dada la ausencia de datos para responder las consultas respecto a vuelos internacionales. Con los datos disponibles sobre vuelos nacionales se necesito transformación de estos para para responder preguntas del análisis. 
 
-se encontraron como retos la relación de los análisis requeridos con los datos disponibles en las fuentes suministradas. Se necesito transformación de los datos para para responder preguntas del análisis. 
+Los KPIs seleccionados fueron el desaprovechamiento de sillas en vuelos nacionales y de capacidad ed carga no transportada, resaltando en tres categorías por color la relación con respecto al promedio.
 
-Los KPIs seleccionados, publicar (si puede hacerlo desde Power BI e indicar la Url donde se pueda consultar). En caso contrario exporte el tablero construido y registre los datos finales utilizados para el tablero, eso nos permitirá interactuar con él y subir el notebook donde realizó el perfilamiento y la preparación de los datos. Finalmente, debe generar un video de máximo 5 minutos donde presente a una junta directiva de la organización que usted considere, el tablero construido, evidenciando un tomador de decisión al que le interesa interactuar con el tablero, las acciones y decisiones que puede tomar gracias a su uso y el posible beneficio que esto traería para la organización que propone. En la sección debe dejar la url del video y registrarlo en el padlet asociado a esta actividad Resultados de análisis Grupo X (recuerde que debe utilizar el padlet del grupo asignado al principio del curso como valor X)
+https://uniandes.padlet.org/miadvirtualmde/n8xfi7ygws6ka5u
