@@ -5,4 +5,4 @@
 
 ### Semanas 3 - 4
 
-* [Modelo dimensional del proyecto](creación de tablas en una base de datos)
+* [Modelo dimensional del proyecto](creación-de-tablas-en-una-base-de-datos)
