@@ -232,6 +232,8 @@ Value	Count	Frequency (%)
 2013-06-20	4	1.4%	 
 Other values (184)	225	77.1%	
 
+{{https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-10-31%20at%208.38.30%20PM.png|fechas}}
+
 La variable fecha_vigencia también presenta valores de años diferentes a los referidos a los suministrados:
 
 Value	Count	Frequency (%)
@@ -279,7 +281,8 @@ only showing top 20 rows
 
 Persistencia en base de datos: df_bd.write.csv("aeropuertos_procesado.csv")
  
-Análisis
+Análisis:
+
 La fuente de datos Aeropuertos tiene 292 registros, con las columnas con variables numéricas 'longitud_pista', 'ancho_pista', 'pbmo', 'elevacion', 'resolucion', 'numero_vuelos_origen', y las columnas categóricas "sigla", "iata", "nombre", "municipio", "departamento", "categoria", "propietario", "explotador", "clase", "tipo". Se realizo perfilamiento de datos, reportando la completitud y la correctitud, la variable iata esta 28% completa y tiene información duplicada de la variable "sigla", la siquiente variable con datos incompletos es fecha_vigencia con una completitud del 24%. La información de aeropuertos suministrados refería construidos antes de 2013, pero se encuentran 50 valores de otros años posteriores del 2014 al 2018. Las fuentes requieren de preparación para utilizarlas en la consultoría, se adicionan información entre ellas y es posible integrarlas. 
 
 
