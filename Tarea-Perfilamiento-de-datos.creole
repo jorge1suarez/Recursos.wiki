@@ -217,7 +217,7 @@ numero_vuelos_origen 71 - 75%
 
 **Correctitud de los datos**
 
-La información de aeropuertos suministrados refería construidos antes de 2013, pero se encuentran valores de otros años:
+La información de aeropuertos suministrados refería construidos antes de 2013, pero se encuentran valores posteriores.
 
 Value	Count	Frequency (%)	 
 1987-02-02	14	4.8%	 
@@ -280,9 +280,7 @@ only showing top 20 rows
 Persistencia en base de datos: df_bd.write.csv("aeropuertos_procesado.csv")
  
 Análisis
-
-Las fuentes requieren de preparación para utilizarlas en la consultoría, se adicionan información entre ellas y es posible integrarlas. 
-Se realizo perfilamiento de datos, reportando la completitud y la correctitud.
+La fuente de datos Aeropuertos tiene 292 registros, con las columnas con variables numéricas 'longitud_pista', 'ancho_pista', 'pbmo', 'elevacion', 'resolucion', 'numero_vuelos_origen', y las columnas categóricas "sigla", "iata", "nombre", "municipio", "departamento", "categoria", "propietario", "explotador", "clase", "tipo". Se realizo perfilamiento de datos, reportando la completitud y la correctitud, la variable iata esta 28% completa y tiene información duplicada de la variable "sigla", la siquiente variable con datos incompletos es fecha_vigencia con una completitud del 24%. La información de aeropuertos suministrados refería construidos antes de 2013, pero se encuentran 50 valores de otros años posteriores del 2014 al 2018. Las fuentes requieren de preparación para utilizarlas en la consultoría, se adicionan información entre ellas y es posible integrarlas. 
 
 
 **1. Sobre la fuente de datos Vuelos, tiene 67599 registros, se presenta la exploración del Dataframe:
