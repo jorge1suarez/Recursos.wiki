@@ -9,4 +9,4 @@
 
 ### Semana 4
  
-* [Tarea calificada Mi primer proceso ETL](Mi-primer-proceso-ETL)
+* [Tarea Mi primer proceso ETL](Mi-primer-proceso-ETL)
