@@ -94,3 +94,5 @@ El modelo se justifica para responder los análisis propuesto como:
      ROWTERMINATOR='0x0a',
      TABLOCK
  );
+
+https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-10-31%20at%205.32.00%20PM.png
