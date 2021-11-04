@@ -4,7 +4,7 @@ Se realiza este modelo multidimensional a partir de los procesos RegistroDeVuelo
 
 A continuación se describen los atributos de las dimensiones que permiten describir los requerimientos analíticos propuestos. 
 
-https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-10-29%20at%209.43.57%20PM.png
+https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-04%20at%207.46.38%20AM.png
 
 https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-10-29%20at%209.46.48%20PM.png
 
