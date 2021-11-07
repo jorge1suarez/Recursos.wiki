@@ -3,7 +3,7 @@
 
 * [Tarea Mi primer tablero de control](Tarea-Mi-primer-tablero-de-control)
 
-### Semana 3
+### Semanas 3-4
 
 * [Modelo dimensional del proyecto](Model-dimensional-del-proyecto)
 
