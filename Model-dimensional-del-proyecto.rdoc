@@ -111,7 +111,7 @@ El modelo se justifica para responder los análisis propuesto como cobertura y c
 
 - Scripts de inserción de datos en las tablas
 
- BULK INSERT vuelos
+ BULK INSERT cobertura
  FROM 'C:\Users\j.suarez1\Documents\Cobertura Aerea de Centros poblados por categoria de Aereopuerto'
  WITH(
      FIELDTERMINATOR=',',
@@ -119,7 +119,7 @@ El modelo se justifica para responder los análisis propuesto como cobertura y c
      TABLOCK
  );
 
- BULK INSERT aeropuertos
+ BULK INSERT matriz
  FROM 'C:\Users\j.suarez1\Documents\Matriz de distancias entre aeropuertos y centros poblados de Colombia Corregido.csv'
  WITH(
      FIELDTERMINATOR=',',
