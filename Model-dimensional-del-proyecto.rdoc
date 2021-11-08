@@ -1,4 +1,6 @@
-Entregable1. El modelo multidimensional que permite realizar los análisis propuestos y justificar sus decisiones. Suponga como procesos: RegistroDeVuelos.
+Entregable 1. 
+
+El modelo multidimensional que permite realizar los análisis propuestos y justificar sus decisiones. Suponga como procesos: RegistroDeVuelos.
 Parte1. Diagrama del modelo multidimensional
 Parte2. Descripción del modelo multidimensional
 Parte3. Los scripts de creación de las tablas
@@ -51,7 +53,7 @@ El modelo se justifica para responder los análisis propuesto como:
     FOREIGN KEY (id_fecha) REFERENCES fecha(id),
  );
 
-3.Scripts de inserción de datos en las tablas
+- Scripts de inserción de datos en las tablas
 
  BULK INSERT vuelos
  FROM 'C:\Users\j.suarez1\Documents\vuelos.csv'
@@ -107,9 +109,26 @@ El modelo se justifica para responder los análisis propuesto como cobertura y c
     FOREIGN KEY (id) REFERENCES centro_poblado_colombia(id),
  );
 
+- Scripts de inserción de datos en las tablas
 
+ BULK INSERT vuelos
+ FROM 'C:\Users\j.suarez1\Documents\Cobertura Aerea de Centros poblados por categoria de Aereopuerto'
+ WITH(
+     FIELDTERMINATOR=',',
+     ROWTERMINATOR='0x0a',
+     TABLOCK
+ );
 
-Entregable2. Proceso ETL
+ BULK INSERT aeropuertos
+ FROM 'C:\Users\j.suarez1\Documents\Matriz de distancias entre aeropuertos y centros poblados de Colombia Corregido.csv'
+ WITH(
+     FIELDTERMINATOR=',',
+     ROWTERMINATOR='0x0a',
+     TABLOCK
+ );
+
+Entregable 2.  Proceso ETL
+
 Parte1. Definir, desarrollar y justificar un proceso de ETL para cargar la información al modelo propuesto.
 Parte2. Mostrar el estado final de la base de datos, con estadísticas sobre filas y columnas de las dimensiones y tablas de hecho y, con ejemplos de los registros insertados en cada una de ellas.
 Parte3. Código asociado al proceso ETL.
@@ -266,8 +285,20 @@ with open('vuelos procesados2.csv', 'r', encoding='utf-8') as f:
 
 conn.commit()
 
+https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-07%20at%209.19.36%20PM.png
 
+https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-07%20at%209.23.53%20PM.png
 
-Entregable3. Generar y mostrar la nueva versión del tablero de control, que toma los datos de la base de datos creada con su modelo multidimensional.
+https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-07%20at%209.20.58%20PM.png
+
+Entregable3. 
+
+Generar y mostrar la nueva versión del tablero de control, que toma los datos de la base de datos creada con su modelo multidimensional.
 Parte1. Incluir imágenes del tablero de control adaptado, indicando los cambios realizados.
 Parte2. Publicar el tablero (si puede hacerlo desde Power BI e indicar la Url donde se pueda consultar). En caso contrario exportar el tablero construido y los datos finales utilizados para el tablero. Estos datos pueden estar en un csv o como un backup de la base de datos cargada.
+
+https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-07%20at%209.05.02%20PM.png
+
+https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-07%20at%209.05.18%20PM.png
+
+https://github.com/jorge1suarez/Recursos/blob/main/tablero_control.pbix
