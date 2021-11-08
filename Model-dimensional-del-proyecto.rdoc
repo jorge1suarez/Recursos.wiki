@@ -1,15 +1,18 @@
-1.Modelo dimensional
+Entregable1. El modelo multidimensional que permite realizar los análisis propuestos y justificar sus decisiones. Suponga como procesos: RegistroDeVuelos.
+Parte1. Diagrama del modelo multidimensional
+Parte2. Descripción del modelo multidimensional
+Parte3. Los scripts de creación de las tablas
 
-Se realiza este modelo multidimensional a partir de los procesos RegistroDeVuelos y RegistroAeropuertos y los datos existentes. Se determinó la tabla de hechos a utilizar, definiendo la granularidad como el nivel de detalle del registro de un vuelo en un rango de fechas por mes y años (2010-2013) de aeropuertos Nacionales de Colombia. Las dimensiones definidas son los datos de los vuelos y aeropuertos. Como medidas que contiene la tabla de hechos son la cantidad de pasajeros, la cantidad de carga a bordo, la fecha del vuelo y el itinerario o ruta realizada.
+1.Modelo dimensional vuelos
+
+https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-07%20at%206.27.33%20PM.png
+
+2. Se realiza este modelo multidimensional a partir del proceso vuelo. Se determinaron las tabla de hechos a utilizar, definiendo la granularidad como el nivel de detalle del registro de un vuelo en un rango de fechas por mes y años (2010-2013) de aeropuertos Nacionales de Colombia. Las dimensiones definidas son aeropuertos y fechas. Como medidas que contiene la tabla de hechos esta el número de vuelos, la cantidad de sillas, pasajeros, la cantidad de carga ofrecida y a bordo.
 
 A continuación se describen los atributos de las dimensiones que permiten describir los requerimientos analíticos propuestos. 
 
-https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-04%20at%207.46.38%20AM.png
+https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-07%20at%206.27.22%20PM.png
 
-https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-10-29%20at%209.46.48%20PM.png
-
-Diagrama del modelo multidimensional RegistroDeVuelos y RegistroAeropuertos
-https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-04%20at%207.42.01%20AM.png
 
 El modelo se justifica para responder los análisis propuesto como: 
 - El número de pasajeros transportados en un rango de fechas de aeropuertos Nacionales de Colombia. 
@@ -18,63 +21,34 @@ El modelo se justifica para responder los análisis propuesto como:
 - La cantidad de carga aérea saliente y entrante a través del tiempo por departamentos de Colombia.
 
 
-2.Scripts de creación de las tablas
+- Scripts de creación de las tablas
 
- CREATE TABLE vuelos(
-    id INT, 
+ CREATE TABLE fecha(
     ano INT,
     mes INT, 
-    origen VARCHAR(255),
-    destino VARCHAR(255),
-    tipo_equipo VARCHAR(255),
-    trafico VARCHAR(255),
-    tipo_operacion VARCHAR(255),
-    empresa VARCHAR(255),
-    vuelos DOUBLE PRECISION, 
-    sillas INT,
-    pasajeros INT, 
-    carga_ofrecida DOUBLE PRECISION,
-    carga_bordo DOUBLE PRECISION,
-   PRIMARY KEY(id)
+    PRIMARY KEY(id)
  );
 
- CREATE TABLE aeropuertos(
-    sigla VARCHAR(255),
+ CREATE TABLE aeropuerto(
     iata VARCHAR(255),
     nombre VARCHAR(255),
     municipio VARCHAR(255),
     departamento VARCHAR(255),
-    categoria VARCHAR(255),
-    latitud DOUBLE PRECISION,
-    longitud DOUBLE PRECISION,
-    explotador VARCHAR(255),
-    longitud_pista DOUBLE PRECISION,
-    ancho_pista DOUBLE PRECISION,
-    pbmo DOUBLE PRECISION,
-    elevacion DOUBLE PRECISION,
-    fecha_construccion DATETIME,
-    clase VARCHAR(255),
-    tipo VARCHAR(255),
-    numero_vuelos_origen DOUBLE PRECISION,
-    gcd_departamento INT,
-    gdc_municipio INT,
-    PRIMARY KEY(sigla)
+    PRIMARY KEY(id)
  );
 
- CREATE TABLE registrovuelosaeropuertos (
-    iata VARCHAR(255),
-    id_vuelo INT,
-    pasajeros INT, 
-    carga_bordo DOUBLE PRECISION,
-    ano INT,
-    mes INT,
-    departamento VARCHAR(255),
-    trafico VARCHAR(255),
+ CREATE TABLE hechovuelo(
+    vuelos INT,
     sillas INT, 
+    pasajeros INT, 
     carga_ofrecida DOUBLE PRECISION,
-    PRIMARY KEY(iata),
-    FOREIGN KEY (iata) REFERENCES aeropuertos(sigla),
-    FOREIGN KEY (id_vuelo) REFERENCES vuelos(id),
+    carga_bordo DOUBLE PRECISION,
+    trafico VARCHAR(255),
+    empresa VARCHAR(255),
+    tipo_equipo VARCHAR(255),
+    tipo_vuelo VARCHAR(255),
+    FOREIGN KEY (id_aeropuerto) REFERENCES aeropuerto(id),
+    FOREIGN KEY (id_fecha) REFERENCES fecha(id),
  );
 
 3.Scripts de inserción de datos en las tablas
@@ -97,4 +71,203 @@ El modelo se justifica para responder los análisis propuesto como:
 
 https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-10-31%20at%205.32.00%20PM.png
 
-https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-10-31%20at%205.32.23%20PM.png
+https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-07%20at%207.46.37%20PM.png
+
+
+1.Modelo dimensional cobertura
+
+https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-07%20at%206.36.02%20PM.png
+
+2. Se realiza este modelo multidimensional a partir del proceso cobertura. Se determinaron las tabla de hechos a utilizar, definiendo la granularidad como el tipo de cobertura, el tipo de aeropuerto mas cercano y las distancias. Las dimensión definida es centro poblado colombia. Como medidas que contiene la tabla de hechos esta el tipo de cobertura, el aeropuerto regional, nacional e internacional y las distancias a aeropuertos regional, nacional e internacional.
+
+El modelo se justifica para responder los análisis propuesto como cobertura y comportamiento de vuelos y aeropuertos en Colombia.
+
+
+- Scripts de creación de las tablas
+
+ CREATE TABLE centro_poblado_colombia(
+    nombre_departamento VARCHAR(255),
+    nombre_centro_poblado VARCHAR(255),
+    tipo_centro_poblado VARCHAR(255),
+ );
+
+ CREATE TABLE hechocobertura(
+    cobertura BIT(255),
+    tipo_cobertura VARCHAR(255),
+    aeropuerto_mas_cercano VARCHAR(255),
+    aerodromo_mas_cercano VARCHAR(255),
+    regional_mas_cercano VARCHAR(255),
+    nacional_mas_cercano VARCHAR(255),
+    internacional_mas_cercano VARCHAR(255),
+    distancia_mas_cercano FLOAT(255),
+    distancia_aerodromo FLOAT(255),
+    distancia_regional FLOAT(255),
+    distancia_nacional FLOAT(255),
+    distancia_internacional FLOAT(255),
+    FOREIGN KEY (id) REFERENCES centro_poblado_colombia(id),
+ );
+
+
+
+Entregable2. Proceso ETL
+Parte1. Definir, desarrollar y justificar un proceso de ETL para cargar la información al modelo propuesto.
+Parte2. Mostrar el estado final de la base de datos, con estadísticas sobre filas y columnas de las dimensiones y tablas de hecho y, con ejemplos de los registros insertados en cada una de ellas.
+Parte3. Código asociado al proceso ETL.
+
+import os
+import pymssql
+import csv
+import math
+from datetime import datetime, date
+from collections import OrderedDict
+
+host = os.environ['MSSQL_HOST']
+user = os.environ['MSSQL_USER']
+password = os.environ['MSSQL_PWD']
+
+conn = pymssql.connect(
+    host=host,
+    user=user,
+    password=password,
+    database='master'
+)
+
+def parse_date(x):
+    try:
+        _date = datetime.strptime(x, '%Y-%m-%d')
+        return x
+    except ValueError:
+        return '1970-01-01'
+
+
+def parse_int(x):
+    try:
+        return int(x)
+    except ValueError:
+        return math.floor(float(x))
+
+
+aeropuertos = {}
+sigla_id = {}
+aeropuerto_keys = OrderedDict({
+    'id': int,
+    'sigla': str,
+    'iata': str,
+    'nombre': str,
+    'municipio': str,
+    'departamento': str,
+    'categoria': str,
+    'latitud': float,
+    'longitud': float,
+    'explotador': str,
+    'longitud_pista': float,
+    'ancho_pista': float,
+    'pbmo': float,
+    'elevacion': float,
+    'fecha_construccion': parse_date,
+    'clase': str,
+    'tipo': str,
+    'numero_vuelos_origen': float,
+    'gcd_departamento': int,
+    'gdc_municipio': int,
+})
+
+
+with open('aeropuertos_procesado.csv', 'r', encoding='utf-8') as f:
+    reader = csv.reader(f, delimiter=',', quotechar='"')
+    for line in f:
+        line = line.strip()
+        if line != '':
+            aeropuerto = dict(zip(aeropuerto_keys, line.split(',')))
+            _id = aeropuerto['id']
+            sigla = aeropuerto['sigla']
+            if sigla not in sigla_id:
+                aeropuertos[_id] = aeropuerto
+                sigla_id[sigla] = _id
+
+
+insertion_str = 'INSERT INTO aeropuertos VALUES({0})'
+for _id in aeropuertos:
+    aeropuerto = aeropuertos[_id]
+    to_insert = []
+    for key in aeropuerto_keys:
+        mapper = aeropuerto_keys[key]
+        value = mapper(aeropuerto[key])
+        to_insert.append(f'{value}' if mapper is not str else f"'{value}'")
+    with conn.cursor() as cursor:
+        cursor.execute(insertion_str.format(','.join(to_insert)))
+
+
+conn.commit()
+
+vuelos_keys = {
+    'id': int, 
+    'ano': int,
+    'mes': int, 
+    'origen': str,
+    'destino': str,
+    'tipo_equipo': str,
+    'trafico': str,
+    'tipo_operacion': str,
+    'empresa': str,
+    'vuelos': float, 
+    'sillas': int,
+    'pasajeros': parse_int, 
+    'carga_ofrecida': float,
+    'carga_bordo': float
+}
+
+vuelos_real_keys = [
+    'id',
+    'fecha',
+    'origen',
+    'destino',
+    'tipo_equipo',
+    'trafico',
+    'tipo_operacion',
+    'empresa',
+    'vuelos',
+    'sillas',
+    'pasajeros',
+    'carga_ofrecida',
+    'carga_bordo',
+]
+
+fecha_insertion_str = "INSERT INTO fechas VALUES({0}, '{1}')"
+vuelos_insertion_str = 'INSERT INTO vuelos VALUES({0})'
+fechas = {}
+vuelos = {}
+with open('vuelos procesados2.csv', 'r', encoding='utf-8') as f:
+    reader = csv.reader(f, delimiter=',', quotechar='"')
+    for line in f:
+        line = line.strip()
+        if line != '':
+            vuelo = {k: vuelos_keys[k](v)
+                     for k, v in zip(vuelos_keys, line.split(','))}
+            #print(vuelo.keys(), vuelo['ano'])
+            ano = vuelo.pop('ano')
+            mes = vuelo.pop('mes')
+            fecha = date(ano, mes, 1)
+            fecha = fecha.isoformat()
+            fecha_id = fechas.get(fecha, len(fechas))
+            if fecha not in fechas:
+                with conn.cursor() as cursor:
+                    cursor.execute(fecha_insertion_str.format(fecha_id, fecha))
+                fechas[fecha] = fecha_id
+            vuelo['fecha'] = fecha_id
+            vuelo['origen'] = sigla_id[vuelo['origen']]
+            vuelo['destino'] = sigla_id[vuelo['destino']]
+            # print(vuelo)
+            values = [f'{vuelo[value]}' if not isinstance(value, str) else f"'{vuelo[value]}'"
+                      for value in vuelos_real_keys]
+            with conn.cursor() as cursor:
+                cursor.execute(vuelos_insertion_str.format(','.join(values)))
+            vuelos[vuelo['id']] = vuelo
+
+conn.commit()
+
+
+
+Entregable3. Generar y mostrar la nueva versión del tablero de control, que toma los datos de la base de datos creada con su modelo multidimensional.
+Parte1. Incluir imágenes del tablero de control adaptado, indicando los cambios realizados.
+Parte2. Publicar el tablero (si puede hacerlo desde Power BI e indicar la Url donde se pueda consultar). En caso contrario exportar el tablero construido y los datos finales utilizados para el tablero. Estos datos pueden estar en un csv o como un backup de la base de datos cargada.
