@@ -7,20 +7,20 @@ Parte3. Los scripts de creación de las tablas
 
 1.Modelo dimensional vuelos
 
-https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-07%20at%206.27.33%20PM.png
+https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-10%20at%208.44.37%20AM.png
 
 2. Se realiza este modelo multidimensional a partir del proceso vuelo. Se determinaron las tabla de hechos a utilizar, definiendo la granularidad como el nivel de detalle del registro de un vuelo en un rango de fechas por mes y años (2010-2013) de aeropuertos Nacionales de Colombia. Las dimensiones definidas son aeropuertos y fechas. Como medidas que contiene la tabla de hechos esta el número de vuelos, la cantidad de sillas, pasajeros, la cantidad de carga ofrecida y a bordo.
 
 A continuación se describen los atributos de las dimensiones que permiten describir los requerimientos analíticos propuestos. 
 
-https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-07%20at%206.27.22%20PM.png
-
+https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-10%20at%208.43.50%20AM.png
 
 El modelo se justifica para responder los análisis propuesto como: 
 - El número de pasajeros transportados en un rango de fechas de aeropuertos Nacionales de Colombia. 
 - La carga transportada en un rango de fechas de aeropuertos Nacionales de Colombia. 
 - La cantidad de pasajeros salientes y entrantes a través del tiempo por departamentos de Colombia.
 - La cantidad de carga aérea saliente y entrante a través del tiempo por departamentos de Colombia.
+- Porcentaje de sillas y carga desaprovechada.
 
 
 - Scripts de creación de las tablas
@@ -70,11 +70,6 @@ El modelo se justifica para responder los análisis propuesto como:
      ROWTERMINATOR='0x0a',
      TABLOCK
  );
-
-https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-10-31%20at%205.32.00%20PM.png
-
-https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-07%20at%207.46.37%20PM.png
-
 
 1.Modelo dimensional cobertura
 
@@ -132,7 +127,7 @@ Entregable 2.  Proceso ETL
 Parte1. Definir, desarrollar y justificar un proceso de ETL para cargar la información al modelo propuesto.
 Parte2. Mostrar el estado final de la base de datos, con estadísticas sobre filas y columnas de las dimensiones y tablas de hecho y, con ejemplos de los registros insertados en cada una de ellas.
 Parte3. Código asociado al proceso ETL.
-
+```
 import os
 import pymssql
 import csv
@@ -284,6 +279,7 @@ with open('vuelos procesados2.csv', 'r', encoding='utf-8') as f:
             vuelos[vuelo['id']] = vuelo
 
 conn.commit()
+```
 
 https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-07%20at%209.19.36%20PM.png
 
@@ -296,6 +292,10 @@ Entregable3.
 Generar y mostrar la nueva versión del tablero de control, que toma los datos de la base de datos creada con su modelo multidimensional.
 Parte1. Incluir imágenes del tablero de control adaptado, indicando los cambios realizados.
 Parte2. Publicar el tablero (si puede hacerlo desde Power BI e indicar la Url donde se pueda consultar). En caso contrario exportar el tablero construido y los datos finales utilizados para el tablero. Estos datos pueden estar en un csv o como un backup de la base de datos cargada.
+
+- Como cambios realizados se facilita la selección del rango de fechas con un slider, con efecto en las gráficas por que ya no hay una división por mes y año.
+
+https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-10%20at%208.47.10%20AM.png
 
 https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-07%20at%209.05.02%20PM.png
 
