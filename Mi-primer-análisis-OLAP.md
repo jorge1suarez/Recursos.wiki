@@ -27,6 +27,15 @@ Entregable2. Crear un cubo OLAP para consumir los datos que va a utilizar en el 
 El archivo excel donde creó el análisis OLAP.
 Backup de la base de datos utilizada.
 
+Salidas de los reportes:
+
+- Análisis del tráfico de pasajeros aéreos en los aeropuertos de Colombia. Esto incluye Número de pasajeros transportados, desaprovechamiento, cantidad de pasajeros entrantes y salientes, entre otros análisis.
+
+- Análisis del tráfico de carga aérea en los aeropuertos de Colombia. Esto incluye carga total transportada, desaprovechamiento, carga entrantes y salientes, entre otros análisis.
+
+- Visualizar la relación entre las características de infraestructura de cada aeropuerto y el número de vuelos.
+
+
 Entregable3. Preparar un video de máximo 5 minutos, para la junta directiva de la empresa donde presente la solución propuesta en esta etapa del proyecto.
 Detallar el análisis construido, evidenciando las acciones y decisiones que puede tomar gracias a su uso y el posible beneficio que esto traería para la organización.
 Dejar en la sección de la wiki la url del video
