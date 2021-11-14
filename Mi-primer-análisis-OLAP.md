@@ -3,18 +3,25 @@ Entregable1. Implementar un análisis OLAP, de los propuestos por el cliente.
 
 Parte1. Describir el proceso que siguió para construir el análisis OLAP seleccionado, incluir los retos que tuvo que afrontar y las decisiones más importantes que tuvo que tomar.
 
-Para el desarrollo se contempló la metodología Kimball, con la definición de los requerimientos del negocio, el modelado dimensional y el desarrollo ETLs. El proceso inicio considerando como requerimiento analítico el comportamiento de vuelos y aeropuertos en Colombia 2010 y 2013, los procesos de negocio tráfico y capacidad de carga aérea en aeropuertos de Colombia y tráfico e infraestructura de aeropuertos. Como retos y decisiones a afrontar fue el diseño del análisis OLAP dados los propuestos por el cliente y el cruce de datos, como llevar a cabo los requerimientos analíticos del tráfico de pasajeros y carga aérea en los aeropuertos de Colombia, con el hecho vuelos, el rol (origen o destino) y las dimensiones aeropuerto, tiempo y geografía, teniendo en cuenta la integridad de las jerarquías dentro de las dimensiones antes de cargar el cubo OLAP y evitar la sobreescritura de atributos. Como decisión importante en cuanto a las dimensiones se considero incluir la geografía dentro de la dimensión aeropuertos, siendo otras opciones tenerla como una dimensión aparte con gerarquía o dimensiones aparte.
+Para el desarrollo se contempló la metodología Kimball, con la definición de los requerimientos del negocio, el modelado dimensional y el desarrollo ETLs. El proceso inicio considerando como requerimiento analítico el comportamiento de vuelos y aeropuertos en Colombia 2010 y 2013, los procesos de negocio tráfico y capacidad de carga aérea en aeropuertos de Colombia y tráfico e infraestructura de aeropuertos. Como retos y decisiones a afrontar fue el diseño del análisis OLAP dados los propuestos por el cliente y el cruce de datos, como llevar a cabo los requerimientos analíticos del tráfico de pasajeros y carga aérea en los aeropuertos de Colombia, con el hecho vuelos, el rol (origen o destino) y las dimensiones aeropuerto, tiempo y geografía, teniendo en cuenta la integridad de las jerarquías dentro de las dimensiones antes de cargar el cubo OLAP y evitar la sobreescritura de atributos. Como decisión importante en cuanto a las dimensiones se considero incluir la geografía dentro de la dimensión aeropuertos, siendo otras opciones tenerla como una dimensión aparte con jerarquía o dimensiones aparte.
  
 Para construir el análisis OLAP seleccionado en Visual Studio se conecto a la base de datos, se realizo la configuración de la fuente de datos, configurando las relaciones y seleccionando las tablas de hechos y dimensiones a incluir en la vista. Se crearon campos calculados y se asignaron los atributos a incluir dentro de las tablas de dimensiones. Por último se creo el cubo seleccionando la tabla de hechos y especificando sus medidas.
 
+A continuación esta el diseño del cubo y del modelo estrella. El hechovuelo y la dimensión aeropuerto tiene las relaciones origen y destino. En la dimensión aeropuerto esta la geografía como atributos departamento y municipio.
+
+
 Parte2. Explicar cómo el resultado del análisis soporta los objetivos de la organización. En este punto debe definir la empresa u organización a la que le está realizando el análisis.
 
-Este tipo de análisis ayudaría por ejemmplo  una aerolínea por proceso comercial de la agencia de aduanas, así como un set de reportes que permita visualizar y consultar la información almacenada en el cubo.
-Una empresa facilitar el acceso 
+Este tipo de análisis ayudaría por ejemplo a una aerolínea en su proceso comercial, mediante la facilidad y el rendimiento OLAP para generar reportes mediante consultas y visualización de la información almacenada en el cubo. Como ventajas esta la la velocidad, el volumen que se puede analizar y la selección de diferentes perspectivas según el usuario. Teniendo información inmediata para tomar decisiones relacionada a tráfico de pasajeros y capacidad de carga aérea según un periodo de tiempo por geografía y aeropuerto de Colombia.
 
 Parte3. Describir dos decisiones o acciones que puede tomar un analista en el negocio con la información brindada en el análisis implementado.
+- Al tener la información de conteo de vuelos por mes, un analista de negocio de una aerolínea podría estudiar las tarifas para promover la venta en las temporadas bajas y aumentar el número de vuelos.
+
+- Con la información de desaprovechamiento podría decidir que tipo de aviones usa según las ruta origen y destino, enviar aviones de menor tamaño según la ocupación y disminuir costos en el desplazamiento de los aviones de mayor tamaño.  
 
 Parte4. Enunciar un nuevo análisis que es posible realizar con el OLAP construido.
+
+- Otro análisis qué es posible realizar es la distribución de vuelos por tipo de avión y las características del aeropuerto como la categoría (internacional, nacional), el ancho y longitud de pista. Esto permite tomar una decisión sobre la elección del tamaño por ruta o necesidad cambio de la infraestructura del aeropuerto.
 
 Entregable2. Crear un cubo OLAP para consumir los datos que va a utilizar en el análisis sobre excel.
 El archivo excel donde creó el análisis OLAP.
