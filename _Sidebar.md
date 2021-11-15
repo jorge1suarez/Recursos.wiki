@@ -14,3 +14,7 @@
 ### Semana 5
 
 * [Tarea Mi primer análisis OLAP](Mi-primer-análisis-OLAP)
+
+### Semana 6
+
+* [Tarea Construir un ETL con historia] (Tarea-Construir-un-ETL-con-historia)
