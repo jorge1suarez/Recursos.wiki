@@ -45,9 +45,9 @@ Salidas de los reportes:
 
 - Visualizar la relación entre las características de infraestructura de cada aeropuerto y el número de vuelos.
 
-![](https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-15%20at%208.18.54%20PM.png)
+![](https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-16%20at%206.38.03%20PM.png)
 
-Relación número de vuelos por categoría del aeropuerto, también se puede realizar por características como longitud o ancho de pista.
+Relación número de vuelos, tipo equipo y categoría del aeropuerto, también se puede realizar por características como longitud o ancho de pista.
 
 https://github.com/jorge1suarez/Recursos/blob/main/olap2.xlsx
 
