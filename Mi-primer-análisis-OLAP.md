@@ -1,4 +1,5 @@
-4. Entregables
+![](https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-15%20at%204.13.50%20PM.png)
+
 Entregable1. Implementar un análisis OLAP, de los propuestos por el cliente.
 
 Parte1. Describir el proceso que siguió para construir el análisis OLAP seleccionado, incluir los retos que tuvo que afrontar y las decisiones más importantes que tuvo que tomar.
@@ -9,6 +10,11 @@ Para construir el análisis OLAP seleccionado en Visual Studio se conecto a la b
 
 A continuación esta el diseño del cubo y del modelo estrella. El hechovuelo y la dimensión aeropuerto tiene las relaciones origen y destino. En la dimensión aeropuerto esta la geografía como atributos departamento y municipio.
 
+![](https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-15%20at%206.48.03%20PM.png)
+
+![](https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-15%20at%206.56.02%20PM.png)
+
+![](https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-15%20at%206.55.38%20PM.png)
 
 Parte2. Explicar cómo el resultado del análisis soporta los objetivos de la organización. En este punto debe definir la empresa u organización a la que le está realizando el análisis.
 
@@ -31,12 +37,29 @@ Salidas de los reportes:
 
 - Análisis del tráfico de pasajeros aéreos en los aeropuertos de Colombia. Esto incluye Número de pasajeros transportados, desaprovechamiento, cantidad de pasajeros entrantes y salientes, entre otros análisis.
 
+![](https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-15%20at%207.04.02%20PM.png)
+
 - Análisis del tráfico de carga aérea en los aeropuertos de Colombia. Esto incluye carga total transportada, desaprovechamiento, carga entrantes y salientes, entre otros análisis.
+
+![](https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-15%20at%207.04.52%20PM.png)
 
 - Visualizar la relación entre las características de infraestructura de cada aeropuerto y el número de vuelos.
 
+![](https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-15%20at%208.18.54%20PM.png)
+
+Relación número de vuelos por categoría del aeropuerto, también se puede realizar por características como longitud o ancho de pista.
+
+https://github.com/jorge1suarez/Recursos/blob/main/olap2.xlsx
+
+https://github.com/jorge1suarez/Recursos/blob/main/olap4.xlsx
+
+https://github.com/jorge1suarez/Recursos/blob/main/Master2.cub
+
+https://github.com/jorge1suarez/Recursos/blob/main/InfraestructuraVisible.zip
 
 Entregable3. Preparar un video de máximo 5 minutos, para la junta directiva de la empresa donde presente la solución propuesta en esta etapa del proyecto.
 Detallar el análisis construido, evidenciando las acciones y decisiones que puede tomar gracias a su uso y el posible beneficio que esto traería para la organización.
 Dejar en la sección de la wiki la url del video
 Registrar el video en el padlet "Resultados de análisis Grupo X": (recuerde que debe utilizar el padlet del grupo asignado al principio del curso como valor X)
+
+https://uniandes.padlet.org/miadvirtualmde/n8xfi7ygws6ka5u
